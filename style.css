@@ -1,0 +1,55 @@
+@font-face{font-family:"Frank Ruhl Libre";src:url(fonts/frank-ruhl-libre.woff2) format("woff2");font-weight:300 900;font-display:swap}
+@font-face{font-family:"Source Sans 3";src:url(fonts/source-sans-3.woff2) format("woff2");font-weight:200 900;font-display:swap}
+:root{color-scheme:light;--wine:#4a1322;--deep:#350c18;--brass:#e0bd72;--ink:#241a1c;--soft:#5b4a4e;
+  --gut:max(20px,calc((100vw - 1160px)/2));--serif:"Frank Ruhl Libre",Georgia,serif}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth}
+body{margin:0;background:#fff;color:var(--ink);font:18px/1.65 "Source Sans 3",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:var(--serif);font-weight:500;line-height:1.08;margin:0;text-wrap:balance}
+p{margin:0}
+img{display:block;max-width:100%;height:auto}
+a:focus-visible{outline:3px solid var(--brass);outline-offset:3px}
+
+header{background:var(--wine);color:#fff;padding:0 var(--gut) clamp(28px,4vw,52px)}
+nav{display:flex;gap:28px;justify-content:flex-end;border-bottom:1px solid #ffffff2e}
+nav a{color:#fff;text-decoration:none;padding:14px 0;font-size:17px}
+nav a:hover{text-decoration:underline;text-underline-offset:6px;text-decoration-color:var(--brass)}
+.masthead{display:grid;grid-template-columns:minmax(0,1.9fr) minmax(0,1fr);gap:32px 56px;align-items:end;padding-top:clamp(30px,5vw,64px)}
+h1{font-size:clamp(38px,6vw,68px)}
+h1 span{display:block;font-size:.66em;margin-top:.18em}
+.aka{color:var(--brass);font-size:clamp(18px,2vw,22px);line-height:1.35;margin-top:18px}
+.kind{font-weight:600;line-height:1.35}
+address{font-style:normal;line-height:1.5;margin:8px 0 18px}
+.call{display:inline-block;background:var(--brass);color:var(--deep);font-size:22px;font-weight:700;line-height:1;padding:15px 24px;border-radius:4px;text-decoration:none;white-space:nowrap}
+.call:hover{background:#f0d18f}
+.front{width:100%;aspect-ratio:1800/699;max-height:640px;object-fit:cover;object-position:50% 60%}
+
+#about{padding:clamp(48px,7vw,96px) var(--gut)}
+h2{font-size:clamp(36px,4.6vw,54px);color:var(--wine)}
+#about h2{padding-bottom:22px;border-bottom:3px double var(--brass)}
+h3{font-size:28px;color:var(--wine)}
+.lead{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2.4fr);gap:14px 48px;padding:36px 0 48px}
+.lead p{font-size:20px}
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:36px 64px;padding:44px 0 52px}
+.pair h3{margin-bottom:12px}
+#about img{width:100%;border-radius:4px}
+
+#mission{background:var(--wine);color:#fff;padding:clamp(52px,8vw,108px) var(--gut)}
+#mission div{max-width:920px;margin:auto;text-align:center}
+#mission h2{color:var(--brass);margin-bottom:26px}
+#mission p{font:400 clamp(21px,2.3vw,27px)/1.55 var(--serif);text-wrap:pretty}
+
+footer{background:var(--deep);color:#f0e4e6;padding:28px var(--gut);display:flex;flex-wrap:wrap;gap:8px 40px;justify-content:space-between;align-items:center;font-size:16px;line-height:1.5}
+.legal{display:flex;gap:28px}
+.legal a{color:var(--brass);padding:10px 0;text-underline-offset:4px}
+
+@media(max-width:760px){
+  .masthead,.lead,.pair{grid-template-columns:minmax(0,1fr)}
+  .masthead{gap:26px}
+  .front{aspect-ratio:3/2;object-position:62% 50%}
+  #about img{aspect-ratio:16/9;object-fit:cover}
+  #about img[src*=maple]{object-position:30% 50%}
+  .lead p{font-size:18px}
+  #mission div{text-align:left}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
